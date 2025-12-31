@@ -1,0 +1,36 @@
+═══════════════════════════════════════════════════════
+  GITHUB'A YÜKLEME ADIMLARI - Emir785 Hesabı
+═══════════════════════════════════════════════════════
+
+✅ GitHub Desktop kurulu! Şimdi şunları yapın:
+
+1️⃣  GitHub Desktop'ı AÇIN
+   → Başlat menüsünden "GitHub Desktop"ı bulun ve açın
+   → GitHub hesabınızla (Emir785) giriş yapın
+
+2️⃣  YEREL REPOSITORY EKLEYİN
+   → File > Add Local Repository
+   → "Choose..." butonuna tıklayın
+   → Bu klasörü seçin: C:\Users\ASUS\Desktop\belediye_doluluk_projesi -
+   → "Add repository" butonuna tıklayın
+
+3️⃣  İLK COMMIT'İ OLUŞTURUN
+   → Sol altta değişiklikler görünecek
+   → Summary kısmına yazın: "Initial commit: Nilüfer Belediyesi Doluluk Takip Projesi"
+   → "Commit to main" butonuna tıklayın
+
+4️⃣  GITHUB'A YAYINLAYIN
+   → Üstte "Publish repository" butonuna tıklayın
+   → Repository name: nilüferhackathon (tam olarak bu isim)
+   → Description: "Nilüfer Belediyesi Doluluk Takip Projesi" (opsiyonel)
+   → "Publish repository" butonuna tıklayın
+
+5️⃣  KONTROL EDİN
+   → Tarayıcıda açın: https://github.com/Emir785/nilüferhackathon
+   → Tüm dosyaların yüklendiğini kontrol edin
+
+═══════════════════════════════════════════════════════
+Repository URL: https://github.com/Emir785/nilüferhackathon
+═══════════════════════════════════════════════════════
+
+

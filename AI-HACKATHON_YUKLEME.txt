@@ -1,0 +1,50 @@
+═══════════════════════════════════════════════════════
+  AI-HACKATHON REPOSITORY'SİNE YÜKLEME
+═══════════════════════════════════════════════════════
+
+Repository: https://github.com/Emir785/AI-Hackathon
+
+═══════════════════════════════════════════════════════
+  YÖNTEM 1: GitHub Desktop (ÖNERİLEN) ⭐
+═══════════════════════════════════════════════════════
+
+1️⃣  GitHub Desktop'ı AÇIN
+
+2️⃣  File > Add Local Repository
+   → "Choose..." butonuna tıklayın
+   → Bu klasörü seçin: C:\Users\ASUS\Desktop\belediye_doluluk_projesi -
+   → "Add repository" butonuna tıklayın
+
+3️⃣  İLK COMMIT'İ OLUŞTURUN
+   → Sol altta Summary kısmına yazın: "Initial commit: Nilüfer Belediyesi Doluluk Takip Projesi"
+   → "Commit to main" butonuna tıklayın
+
+4️⃣  MEVCUT REPOSITORY'YE BAĞLAYIN
+   → Repository > Repository Settings (veya Ctrl + ,)
+   → "Remote" sekmesine gidin
+   → Primary remote repository URL: https://github.com/Emir785/AI-Hackathon.git
+   → "Save" butonuna tıklayın
+
+5️⃣  GITHUB'A PUSH EDİN
+   → Üstte "Publish repository" yerine "Push origin" butonu görünecek
+   → "Push origin" butonuna tıklayın
+
+✅ TAMAMLANDI! 
+   → https://github.com/Emir785/AI-Hackathon adresinden kontrol edin
+
+═══════════════════════════════════════════════════════
+  YÖNTEM 2: Git Komut Satırı (Git kuruluysa)
+═══════════════════════════════════════════════════════
+
+PowerShell'de şu komutları çalıştırın:
+
+cd "C:\Users\ASUS\Desktop\belediye_doluluk_projesi -"
+git init
+git add .
+git commit -m "Initial commit: Nilüfer Belediyesi Doluluk Takip Projesi"
+git remote add origin https://github.com/Emir785/AI-Hackathon.git
+git branch -M main
+git push -u origin main
+
+═══════════════════════════════════════════════════════
+
